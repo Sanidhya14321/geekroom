@@ -9,7 +9,7 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ArrowUpRight } from "lucide-react";
 import { navLinks, site } from "@/data/site";
 import ThemeToggle from "@/components/theme/ThemeToggle";
-import { SantaHat } from "@/components/layout/Snowfall";
+import { SantaHat } from "@/components/layout/SantaHat";
 
 function isActive(pathname: string, href: string) {
   if (href === "/") return pathname === "/";

@@ -9,7 +9,6 @@ import SmoothScroll from "@/components/motion/SmoothScroll";
 import PageTransition from "@/components/motion/PageTransition";
 import ChinkuDock from "@/components/layout/ChinkuDock";
 import ThemeProvider, { themeScript } from "@/components/theme/ThemeProvider";
-import { Snowfall } from "@/components/layout/Snowfall";
 import "./globals.css";
 import { stat } from "@/data/stats";
 import { JsonLd, organizationLd } from "@/lib/jsonld";
@@ -59,7 +58,6 @@ export default function RootLayout({
           </PageTransition>
           {/* Outside the page transition so its fixed position isn't trapped by transforms */}
           <ChinkuDock />
-          <Snowfall />
         </SmoothScroll>
         </ThemeProvider>
       </body>
