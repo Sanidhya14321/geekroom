@@ -3,13 +3,13 @@
 import { motion } from "motion/react";
 import Funnel from "./figures/Funnel";
 import { Reveal, Section, SectionHeading, useReduced } from "@/components/case-studies/shared/ui";
-import WatchLink from "@/components/case-studies/shared/WatchLink";
-import { conversions, timeline } from "@/data/inferathon";
+import VideoEmbed from "@/components/case-studies/shared/VideoEmbed";
+import { conversions, finalRecording, timeline } from "@/data/inferathon";
 import { IN_VIEW_MARGIN } from "@/components/case-studies/shared/config";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
-/** Chapter 4: the dates from sign-up to the final, then how many made it through each stage. */
+/** Chapter 4: the dates from sign-up to the final, the final itself to watch, then how many made it through each stage. */
 export default function Weeks() {
   const reduce = useReduced();
   return (
@@ -43,10 +43,21 @@ export default function Weeks() {
             <p className="label mt-[1rem] uppercase">{r.date}</p>
             <p className="mt-[0.382rem] font-display text-[1.272rem]/[1.5] leading-tight font-bold [font-stretch:90%]">{r.title}</p>
             <p className="mt-[0.382rem] text-[1rem]/[1.618] leading-snug text-muted">{r.text}</p>
-            {r.video && <WatchLink href={r.video} label="Watch the final" />}
           </motion.li>
         ))}
       </ol>
+
+      <div className="mt-[4.236rem] grid items-start gap-[2.618rem] lg:grid-cols-[minmax(0,1.618fr)_minmax(0,1fr)] lg:gap-[4.236rem]">
+        <Reveal>
+          <VideoEmbed video={finalRecording} showTitle={false} />
+        </Reveal>
+        <Reveal delay={120} className="border-t border-line pt-[1.618rem]">
+          <p className="label uppercase">Watch the final</p>
+          <p className="mt-[1rem] font-display text-[1.618rem]/[1.236] font-bold [font-stretch:88%]">{finalRecording.title}</p>
+          <p className="mt-[1rem] max-w-[38.2rem] text-[1rem]/[1.618] text-muted">{finalRecording.text}</p>
+          <p className="label mt-[1.618rem] uppercase tnum">{finalRecording.date} · {finalRecording.length}</p>
+        </Reveal>
+      </div>
 
       <div className="mt-[6.854rem] grid items-start gap-[2.618rem] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.618fr)] lg:gap-[4.236rem]">
         <ol className="border-t border-line">

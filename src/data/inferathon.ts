@@ -108,15 +108,23 @@ export const support = [
 ];
 
 // ---------------------------------------------------------------- 04 The two weeks
-// The final round's recording is on Geek Room's YouTube channel.
-export const timeline: { date: string; title: string; text: string; video?: string }[] = [
+export const timeline = [
   { date: "30 Nov", title: "Event opens", text: "Builders register on Luma, alone or in teams of up to four." },
   { date: "5 Dec", title: "Problem statements", text: "Full briefs for both tracks go live, and the build starts." },
   { date: "5–11 Dec", title: "Seven days of building", text: "Online, with Superlinked's docs, cookbook and mentors." },
   { date: "12 Dec", title: "Mentoring and evaluation", text: "Submissions are reviewed and scored out of 90." },
   { date: "14–15 Dec", title: "Finalists announced", text: "Twelve teams move on to the final." },
-  { date: "20 Dec", title: "Final and winners", text: "Finalists present live and the judges pick the winners.", video: "https://www.youtube.com/watch?v=vQK0RvhF8bE" },
+  { date: "20 Dec", title: "Final and winners", text: "Finalists present live and the judges pick the winners." },
 ];
+
+// The live final on Geek Room's YouTube channel, shown under the timeline.
+export const finalRecording = {
+  id: "vQK0RvhF8bE",
+  title: "The final: twelve finalist teams, live",
+  date: "20 Dec",
+  length: "2 h 21 min",
+  text: "All twelve finalist teams presented their agents live to the judges, who then named one winner per track. The full session is on YouTube.",
+};
 
 export const funnel = [
   { value: "1,262", label: "Registered", note: "On Luma, from 30+ countries" },

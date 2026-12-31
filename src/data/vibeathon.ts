@@ -86,12 +86,17 @@ export const rubric = [
   { name: "Presentation and docs", points: 10 },
 ];
 
-// Recordings of the two live rounds, from Geek Room's YouTube channel.
-export const rounds: { date: string; title: string; text: string; video?: string }[] = [
+export const rounds = [
   { date: "4 Nov", title: "Registration opens", text: "300+ participants sign up in the first week." },
   { date: "15 Nov", title: "Registration closes", text: "Participants build online, wherever they are." },
-  { date: "8 Dec", title: "Round 1, 6:00 PM IST", text: "The first seven finalists present to the judges.", video: "https://www.youtube.com/watch?v=z1_4SX8y_ew" },
-  { date: "9 Dec", title: "Round 2, 6:00 PM IST", text: "The other seven present, and the judges pick the winners.", video: "https://www.youtube.com/watch?v=bF4pzusrqmw" },
+  { date: "8 Dec", title: "Round 1, 6:00 PM IST", text: "The first seven finalists present to the judges." },
+  { date: "9 Dec", title: "Round 2, 6:00 PM IST", text: "The other seven present, and the judges pick the winners." },
+];
+
+// Recordings of the two live rounds on Geek Room's YouTube channel, shown under the timeline.
+export const recordings = [
+  { id: "z1_4SX8y_ew", title: "Round 1: the first seven finalists", date: "8 Dec", length: "2 h 20 min", thumb: "maxresdefault" as const },
+  { id: "bF4pzusrqmw", title: "Round 2: the other seven, and the winners", date: "9 Dec", length: "1 h 36 min", thumb: "maxresdefault" as const },
 ];
 
 // ---------------------------------------------------------------- 06 Finalists

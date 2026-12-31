@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "spaces.geekroom.co.in" },
       { protocol: "https", hostname: "d4808twzxm8g1.cloudfront.net" },
+      // Thumbnails for the case studies' YouTube recordings.
+      { protocol: "https", hostname: "i.ytimg.com" },
     ],
   },
   async redirects() {

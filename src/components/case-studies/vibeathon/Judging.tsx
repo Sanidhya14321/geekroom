@@ -2,11 +2,11 @@
 
 import Rubric from "./figures/Rubric";
 import { GrowBar, Reveal, Section, SectionHeading } from "@/components/case-studies/shared/ui";
-import WatchLink from "@/components/case-studies/shared/WatchLink";
-import { rounds, rubric } from "@/data/vibeathon";
+import VideoEmbed from "@/components/case-studies/shared/VideoEmbed";
+import { recordings, rounds, rubric } from "@/data/vibeathon";
 
 
-/** Chapter 5: the rubric as a ring and a ledger, then the dates from sign-up to the final. */
+/** Chapter 5: the rubric as a ring and a ledger, the dates from sign-up to the final, then both live rounds to watch. */
 export default function Judging() {
   return (
     <Section id="judging">
@@ -44,10 +44,19 @@ export default function Judging() {
               <p className="label mt-[1rem] uppercase">{r.date}</p>
               <p className="mt-[0.382rem] font-display text-[1.272rem]/[1.5] leading-tight font-bold [font-stretch:90%]">{r.title}</p>
               <p className="mt-[0.382rem] text-[1rem]/[1.618] leading-snug text-muted">{r.text}</p>
-              {r.video && <WatchLink href={r.video} />}
             </Reveal>
           ))}
         </ol>
+      </div>
+      <div className="mt-[4.236rem]">
+        <p className="label mb-[1.618rem] uppercase">Watch both live rounds</p>
+        <div className="grid gap-[1.618rem] md:grid-cols-2">
+          {recordings.map((v, i) => (
+            <Reveal key={v.id} delay={i * 120}>
+              <VideoEmbed video={v} />
+            </Reveal>
+          ))}
+        </div>
       </div>
     </Section>
   );
